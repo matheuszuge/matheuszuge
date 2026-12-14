@@ -1,11 +1,8 @@
-### Hello 👋
+### About the photo 🪖
 
-I'm Matheus, and I've been working as a Full Stack developer, primarily in the PHP and JavaScript ecosystems.
-I have experience maintaining **monolithic systems** in PHP, implementing **process automation**, and integrating **frontend and backend features** with a focus on testing and continuous improvement.
+The soldier in my profile picture is my grandfather, serving in the Brazilian Army in 1951.
 
-My tech stack includes **PHP**, **Node.js**, **TypeScript**, **JavaScript**, **HTML5**, **CSS3**, **Bootstrap**, **TailwindCSS**, and **MySQL**, along with tools like **Git**, **GitHub**, **Docker**, **CI/CD**, and **Unit Testing**.
+He raised me like his own son, and he taught me the first rule I still follow every time I write code:
+**whatever you do, do it with dedication and put your whole energy into it.**
 
-When I'm not coding, I’m learning new technologies, solving complex problems, and contributing to impactful projects.
-
-**Contact:**  
-[LinkedIn](https://www.linkedin.com/in/matheuszuge) | [GitHub](https://github.com/matheuszuge) | [Email](mailto:matheusrzuge@gmail.com)
+He passed away in 2014. I miss him, and I'm proud to carry his lesson into my work every day.
